@@ -73,7 +73,7 @@ Assuntos utilizados no projeto e materiais para consulta:
 
 ## Uso do ChatGPT
 
-O ChatGPT foi utilizado para criar as sinopses e os cartazes ilustrativos dos filmes fictícios, tirar dúvidas sobre JSX (elementos e componentes do React), Hooks e rotas, e auxiliar na implementação e simplificação do código. Os dados dos filmes são fictícios.
+O projeto contou com apoio do ChatGPT, incluindo a criação das sinopses e dos cartazes ilustrativos dos filmes fictícios e o esclarecimento de dúvidas sobre React, como JSX, componentes, Hooks e rotas. Os dados dos filmes são fictícios.
 
 ## Como explicar o código
 
