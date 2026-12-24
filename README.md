@@ -13,7 +13,13 @@ npm install
 npm run dev
 ```
 
-Abra o endereço que aparece no terminal, normalmente http://localhost:5173.
+Abra o endereço que aparece no terminal, normalmente http://localhost:5173/cinex/.
+
+## Site publicado
+
+Acesse: https://colombovictor.github.io/cinex/
+
+A versão estática é hospedada pelo GitHub Pages a partir da branch gh-pages. O HashRouter permite abrir e recarregar as páginas diretamente, sem um servidor de rotas.
 
 ## Páginas
 
@@ -26,7 +32,7 @@ Abra o endereço que aparece no terminal, normalmente http://localhost:5173.
 
 ## Fonte de dados
 
-Os dados são fictícios e estão em `public/data/filmes.json`. As imagens são ilustrativas, geradas com IA. O serviço `src/services/filmes.js` utiliza `axios.get('/data/filmes.json')`. O componente App utiliza useEffect para carregar os dados e useState para controlar carregamento, erros e favoritos. Não é necessário banco de dados ou API externa.
+Os dados são fictícios e estão em `public/data/filmes.json`. As imagens são ilustrativas, geradas com IA. O serviço `src/services/filmes.js` utiliza `axios.get(import.meta.env.BASE_URL + 'data/filmes.json')`. O componente App utiliza useEffect para carregar os dados e useState para controlar carregamento, erros e favoritos. Não é necessário banco de dados ou API externa.
 
 ## Estrutura
 
