@@ -23,7 +23,7 @@ A versão estática é hospedada pelo GitHub Pages a partir da branch gh-pages. 
 
 ## Páginas
 
-- `/`: início e filme em destaque.
+- `/`: início e lista de filmes cadastrados.
 - `/filmes`: catálogo com pesquisa, gênero e ordenação.
 - `/generos`: gêneros e acesso ao catálogo filtrado.
 - `/filme/:id`: detalhes de um filme.

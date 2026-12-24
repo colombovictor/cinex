@@ -5,8 +5,7 @@ export default function Header({ quantidade }) {
     <header className="header">
       <div className="header-inner">
         <Link to="/" className="logo" aria-label="CineX - início">
-          <span className="logo-icon" aria-hidden="true"></span>
-          Cine<span>X</span>
+          CineX
         </Link>
         <nav aria-label="Menu principal">
           <NavLink to="/" end>Início</NavLink>

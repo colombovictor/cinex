@@ -18,3 +18,5 @@ O projeto foi testado em Chromium, com o servidor Vite local.
 Os filmes e os dados são fictícios. Execute novamente no seu computador e confira a aba Network antes da entrega.
 
 A compilação para GitHub Pages também foi testada localmente em /cinex/: as seis rotas, recargas diretas, JSON e imagem HTTP 200, sem erros JavaScript.
+
+Após simplificar o layout, foram repetidos os testes da compilação em /cinex/: seis rotas, recargas, busca, favoritos e ausência de overflow horizontal em quatro larguras.
