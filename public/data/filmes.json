@@ -1,0 +1,74 @@
+[
+  {
+    "id": 1,
+    "titulo": "Eclipse de Marte",
+    "genero": "Ficção científica",
+    "ano": 2025,
+    "duracao": 128,
+    "nota": 8.9,
+    "diretor": "Clara Monteiro",
+    "sinopse": "Após perder contato com a base terrestre, uma astronauta atravessa as paisagens de Marte em busca de uma estação abandonada. Um eclipse inesperado revela que o planeta guarda um segredo capaz de mudar o futuro da missão.",
+    "arte": 0,
+    "cor": "#a24e2f"
+  },
+  {
+    "id": 2,
+    "titulo": "Cidade de Néon",
+    "genero": "Suspense",
+    "ano": 2024,
+    "duracao": 112,
+    "nota": 8.2,
+    "diretor": "Rafael Nunes",
+    "sinopse": "Em uma cidade iluminada por néon, um investigador encontra uma pista que liga desaparecimentos aparentemente comuns a um mistério nas ruas da metrópole.",
+    "arte": 1,
+    "cor": "#485c91"
+  },
+  {
+    "id": 3,
+    "titulo": "Além do Cume",
+    "genero": "Aventura",
+    "ano": 2025,
+    "duracao": 119,
+    "nota": 8.5,
+    "diretor": "Laura Vieira",
+    "sinopse": "Dois amigos embarcam em uma expedição pelos picos nevados de uma cordilheira remota e descobrem que a maior conquista da jornada talvez não seja chegar ao topo.",
+    "arte": 2,
+    "cor": "#5b798a"
+  },
+  {
+    "id": 4,
+    "titulo": "O Livro das Sombras",
+    "genero": "Fantasia",
+    "ano": 2023,
+    "duracao": 104,
+    "nota": 7.8,
+    "diretor": "Elisa Costa",
+    "sinopse": "Uma bibliotecária encontra um livro antigo que transforma as histórias em realidade. Para proteger a cidade, ela precisa desvendar as regras dessa magia antes da última página.",
+    "arte": 3,
+    "cor": "#796141"
+  },
+  {
+    "id": 5,
+    "titulo": "Último Verão na Costa",
+    "genero": "Romance",
+    "ano": 2024,
+    "duracao": 98,
+    "nota": 8.0,
+    "diretor": "Daniel Rocha",
+    "sinopse": "Duas pessoas que seguem caminhos diferentes se reencontram em uma viagem pela costa. Entre paisagens e antigas lembranças, elas precisam decidir o que realmente desejam para o futuro.",
+    "arte": 4,
+    "cor": "#bb7451"
+  },
+  {
+    "id": 6,
+    "titulo": "Abismo Azul",
+    "genero": "Aventura",
+    "ano": 2025,
+    "duracao": 121,
+    "nota": 8.4,
+    "diretor": "Marina Duarte",
+    "sinopse": "Uma equipe de pesquisadores parte em uma missão às profundezas do oceano e registra um fenômeno inexplicável que desafia tudo o que sabia sobre o mundo submerso.",
+    "arte": 5,
+    "cor": "#27677f"
+  }
+]
