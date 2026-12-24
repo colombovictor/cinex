@@ -20,3 +20,5 @@ Os filmes e os dados são fictícios. Execute novamente no seu computador e conf
 A compilação para GitHub Pages também foi testada localmente em /cinex/: as seis rotas, recargas diretas, JSON e imagem HTTP 200, sem erros JavaScript.
 
 Após simplificar o layout, foram repetidos os testes da compilação em /cinex/: seis rotas, recargas, busca, favoritos e ausência de overflow horizontal em quatro larguras.
+
+Após a simplificação do código, o build e os testes locais foram repetidos: seis rotas e recargas, filtros, ordenação, favoritos persistentes, detalhe e rota inválidos, erro de requisição e nova tentativa, imagens e JSON HTTP 200 e responsividade. Tudo aprovado.
