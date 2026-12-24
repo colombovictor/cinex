@@ -30,7 +30,9 @@ Os filmes ficam no arquivo `public/data/filmes.json` e são carregados com Axios
 - [React Router](https://reactrouter.com/)
 - [Axios](https://axios-http.com/docs/intro)
 
-O projeto contou com apoio do ChatGPT, incluindo a criação das sinopses e dos cartazes dos filmes e o esclarecimento de dúvidas sobre React e JSX.
+## Créditos
+
+Os cartazes e as sinopses dos filmes fictícios foram criados com apoio de inteligência artificial. O ChatGPT também foi utilizado para esclarecer dúvidas sobre React e JSX.
 
 ## Acesso ao site
 
